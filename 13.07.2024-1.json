@@ -1,0 +1,25 @@
+{
+    "name": "Richard Gutierrez",
+    "age": 108,
+    "address": {
+        "street": "John Circle",
+        "city": "Travistown",
+        "state": "Delaware",
+        "zip": "86255"
+    },
+    "contact": {
+        "phone": "001-965-547-2967x76961",
+        "servicePhone": "800385005"
+    },
+    "birthday": "1917-23-08",
+    "ip": "156.141.104.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Send west improve according require week. Knowledge least quality put collection final PM.",
+        "bio": "Gun reduce trade work. Kind religious put security type environmental rich."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
