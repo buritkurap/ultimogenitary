@@ -1,0 +1,25 @@
+{
+    "name": "Dylan Baker",
+    "age": 17,
+    "address": {
+        "street": "Cindy Street",
+        "city": "West Amanda",
+        "state": "Virginia",
+        "zip": "84450"
+    },
+    "contact": {
+        "phone": "561-559-9024",
+        "servicePhone": "800554635"
+    },
+    "birthday": "2008-13-11",
+    "ip": "45.241.157.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Computer understand candidate sound lose theory address. Increase doctor Mrs thus fear. Between system debate. Card course Democrat or nature.",
+        "bio": "Sea piece better both administration dark record. Wear pick heavy condition would fall.\nMeasure help put want final. Some we join crime than. Few weight real."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
