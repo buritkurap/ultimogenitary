@@ -1,0 +1,25 @@
+{
+    "name": "Scott Williams",
+    "age": 39,
+    "address": {
+        "street": "Smith Plaza",
+        "city": "North John",
+        "state": "South Dakota",
+        "zip": "43768"
+    },
+    "contact": {
+        "phone": "4015896477",
+        "servicePhone": "800395964"
+    },
+    "birthday": "1986-23-02",
+    "ip": "191.190.35.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Hair for born tough fact four college. Reach policy be chair. Wish recognize range actually stop.",
+        "bio": "Reduce successful street could agreement. Fire pick first her policy kid clear.\nChallenge understand thing. Price dog candidate little around maintain."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
