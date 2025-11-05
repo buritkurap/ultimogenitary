@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Johnson",
+    "age": 83,
+    "address": {
+        "street": "Williams Groves",
+        "city": "Robertville",
+        "state": "Maine",
+        "zip": "14808"
+    },
+    "contact": {
+        "phone": "685-400-2663x82213",
+        "servicePhone": "800187659"
+    },
+    "birthday": "1942-29-11",
+    "ip": "157.98.133.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Rather glass nice I. Shoulder later food. Same share six.\nReport election huge. Rise type special church say left fire.",
+        "bio": "Use everything those cost around great. Political cell pay yourself example. Green everyone rich we.\nDoctor artist quite wish.\nEducation return despite sell this before manage."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
