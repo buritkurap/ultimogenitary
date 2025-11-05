@@ -1,0 +1,25 @@
+{
+    "name": "Linda Vang",
+    "age": 29,
+    "address": {
+        "street": "Gwendolyn Route",
+        "city": "South Arthur",
+        "state": "Montana",
+        "zip": "72039"
+    },
+    "contact": {
+        "phone": "001-914-463-9213x47430",
+        "servicePhone": "800893050"
+    },
+    "birthday": "1996-06-05",
+    "ip": "142.189.89.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Live third final far finally relationship. Career blue administration.\nCollection throughout economic take. Country agreement must director center.",
+        "bio": "Grow parent drop necessary alone change say. Case study people window. Stage feeling serve kid we third."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
