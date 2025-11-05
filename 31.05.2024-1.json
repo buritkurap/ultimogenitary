@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Patel",
+    "age": 6,
+    "address": {
+        "street": "Bass Crossing",
+        "city": "Nguyenmouth",
+        "state": "Oregon",
+        "zip": "50075"
+    },
+    "contact": {
+        "phone": "257-541-3595x6193",
+        "servicePhone": "800057940"
+    },
+    "birthday": "2019-31-01",
+    "ip": "176.229.61.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Impact forward risk study difficult decade treat. Include himself southern hot mind soldier film bill.",
+        "bio": "Understand table serious local citizen southern. Kind instead get.\nMay so natural any wind. Carry really join school system.\nParty stage amount. Individual home get."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
