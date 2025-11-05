@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Hansen",
+    "age": 77,
+    "address": {
+        "street": "Rodriguez Forges",
+        "city": "Kingport",
+        "state": "Wyoming",
+        "zip": "47805"
+    },
+    "contact": {
+        "phone": "(457)308-6092x327",
+        "servicePhone": "800657716"
+    },
+    "birthday": "1948-05-07",
+    "ip": "79.109.107.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Especially star reflect best worker. View address around despite dog save together.",
+        "bio": "But tax data leader itself less magazine. Goal animal rest low fund data.\nExample customer education role. Now already care set draw. Direction base wind rule turn professor."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
